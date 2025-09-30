@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimarket - Tienda Online</title>
+  <!-- Enlace al CSS externo -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 Minimarket El Ahorro</h1>
+    <p>Arma tu pedido y envíalo por WhatsApp</p>
+  </header>
+
+  <section class="catalogo">
+    <div class="producto">
+      <img src="img/confort.jpg" alt="confort">
+      <h3>confort 4 unidades</h3>
+      <p>$1.000</p>
+      <button class="btn" onclick="agregarAlCarrito('confort', 1000, document.getElementById('cantidad-confort').value)">Añadir al carrito</button>
+      <input type="number" id="cantidad-confort" value="1" min="1" style="width:60px">
+    </div>
+
+    <div class="producto">
+      <img src="img/aceite_oliva_chef.jpg" alt="Aceite_oliva_chef">
+      <h3>Aceite de olviva chef</h3>
+      <p>$1.200</p>
+      <button class="btn" onclick="agregarAlCarrito('Aceite_oliva_chef', 1200, document.getElementById('cantidad-Aceite_oliva_chef').value)">Añadir al carrito</button>
+      <input type="number" id="cantidad-Aceite_oliva_chef" value="1" min="1" style="width:60px">
+    </div>
+
+    <div class="producto">
+      <img src="img/arroz.jpg" alt="Arroz">
+      <h3>Arroz 1kg</h3>
+      <p>$2000</p>
+      <button class="btn" onclick="agregarAlCarrito('Arroz', 2000, document.getElementById('cantidad-arroz').value)">Añadir al carrito</button>
+      <input type="number" id="cantidad-arroz" value="1" min="1" style="width:60px">
+    </div>
+
+    <div class="producto">
+      <img src="img/fideo.jpg" alt="Fideo">
+      <h3>Fideo</h3>
+      <p>$900</p>
+      <button class="btn" onclick="agregarAlCarrito('fideo', 900, document.getElementById('cantidad-fideo').value)">Añadir al carrito</button>
+      <input type="number" id="cantidad-fideo" value="1" min="1" style="width:60px">
+    </div>
+
+    <div class="producto">
+      <img src="img/azucar.jpg" alt="Azucar">
+      <h3>Azucar</h3>
+      <p>$990</p>
+      <button class="btn" onclick="agregarAlCarrito('Azucar', 990, document.getElementById('cantidad-azucar').value)">Añadir al carrito</button>
+      <input type="number" id="cantidad-azucar" value="1" min="1" style="width:60px">
+    </div>
+
+    <div class="producto">
+      <img src="img/huevos.jpg" alt="Huevos">
+      <h3>Badeja de Huevo 12und</h3>
+      <p>$3240</p>
+      <button class="btn" onclick="agregarAlCarrito('Huevos', 3240, document.getElementById('cantidad-huevos').value)">Añadir al carrito</button>
+      <input type="number" id="cantidad-huevos" value="1" min="1" style="width:60px">
+    </div>
+
+
+
+    
+  </section>
+
+  <section id="carrito">
+    <h2>🛒 Carrito</h2>
+    <ul id="lista-carrito"></ul>
+    <p><strong>Total: $<span id="total">0</span></strong></p>
+    <button class="btn" onclick="enviarPedido()">Enviar pedido por WhatsApp</button>
+  </section>
+
+  <!-- Enlace al JavaScript externo -->
+  <script src="js/app.js"></script>
+</body>
+</html>
